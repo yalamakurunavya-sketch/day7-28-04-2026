@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 7</title>
+    <style>
+        body {
+            margin: 0;
+            padding-top: 80px;
+            height: 200vh;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #aaefaa;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 10;
+        }
+
+        .left h1 {
+            font-size: 40px;
+        }
+
+        .center {
+            display: flex;
+            gap: 50px;
+            font-size: 20px;
+            font-weight: 500;
+        }
+
+        a {
+            text-decoration: none;
+            color: black;
+            cursor: pointer;
+        }
+
+        a:active {
+            color: #e3a22a;
+            text-decoration: underline;
+        }
+
+        .right {
+            display: flex;
+            gap: 20px;
+        }
+
+        .right button {
+            background-color: rgb(225, 150, 123);
+            border: none;
+            border-radius: 999px;
+            padding: 8px 18px;
+            color: white;
+            cursor: pointer;
+        }
+
+        /*cards*/
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px;
+        }
+
+        .card {
+            position: relative;
+            width: 280px;
+            padding: 20px;
+            border-radius: 15px;
+            background: white;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .badge {
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            background: #ff4d6d;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 50%;
+            font-size: 13px;
+        }
+
+        .card h2 {
+            margin: 10px 0;
+        }
+
+        .card p {
+            font-size: 16px;
+            margin-bottom: 15px;
+        }
+
+        .card button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 20px;
+            background: rgb(89, 89, 227);
+            color: white;
+            cursor: pointer;
+        }
+
+        .message {
+            position: absolute;
+            bottom: -50px;
+            left: 50%;
+            background: #ff758c;
+            color: white;
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            opacity: 0;
+            transition: 0.3s;
+        }
+
+        .card:hover .message {
+            bottom: -10px;
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="left">
+            <h1>Optty</h1>
+        </div>
+        <div class="center">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+        <div class="right">
+            <button>Academy</button>
+            <button>Training Partner</button>
+        </div>
+    </header>
+
+    <section class="cards">
+        <div class="card">
+            <span class="badge">1</span>
+            <h2>Episode 1</h2>
+            <p>
+                A mysterious incident brings two strangers together.
+                Their lives slowly begin to intertwine in unexpected ways.
+                A journey of fate and emotions begins.
+            </p>
+            <button>Play</button>
+            <div class="message">New Notification!</div>
+        </div>
+        <div class="card">
+            <span class="badge">2</span>
+            <h2>Episode 2</h2>
+            <p>
+                Secrets start to surface, creating tension between them.
+                Misunderstandings grow with every passing moment.
+                Feelings become harder to ignore.
+            </p>
+            <button>Continue</button>
+            <div class="message">New Notification!</div>
+        </div>
+        <div class="card">
+            <span class="badge">3</span>
+            <h2>Episode 3</h2>
+            <p>
+                A shocking truth changes everything they believed.
+                Trust begins to break under emotional pressure.
+                A life-changing decision must be made.
+            </p>
+            <button>Watch</button>
+            <div class="message">New Notification!</div>
+        </div>
+    </section>
+</body>
+
+</html>
